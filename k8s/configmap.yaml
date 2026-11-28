@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: web-config
+  namespace: projet-cloud
+data:
+  APP_ENV: "production"
+  APP_NAME: "projet-cloud"
